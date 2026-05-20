@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "358207820488",
+    "firebase_url": "https://moodtrackerdb.firebaseio.com",
+    "project_id": "moodtrackerdb",
+    "storage_bucket": "moodtrackerdb.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:358207820488:android:e14a7c66a8ec634ab64bfd",
+        "android_client_info": {
+          "package_name": "com.example.moodtrackerapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "358207820488-d4buu060nvrjm13ivj8m13bhmdj4f91t.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZ4kR1V0Pvsw6aHJ5YhZj2XDxmGq7HIkc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "358207820488-d4buu060nvrjm13ivj8m13bhmdj4f91t.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

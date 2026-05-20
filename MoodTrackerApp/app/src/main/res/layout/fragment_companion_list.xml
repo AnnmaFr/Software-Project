@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".CompanionList"
+    android:scrollbars="vertical">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:text="Companions"
+        android:textColor="@color/colorPrimaryDark"
+        android:textSize="32dp"
+        android:textStyle="bold"
+        android:id="@+id/title"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:layout_width="match_parent"
+        android:layout_height="450dp"
+        android:layout_below="@id/title"
+        android:padding="4dp"
+        android:scrollbars="vertical"
+        android:id="@+id/companionList"
+        />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:text=""
+        android:textColor="@color/colorPrimaryDark"
+        android:textSize="12dp"
+        android:id="@+id/test"
+        android:layout_below="@id/companionList"/>
+
+    <Button
+        android:id="@+id/addCompanion"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/companionList"
+        android:layout_marginTop="31dp"
+        android:text="Add Companions"
+        android:layout_centerHorizontal="true"/>
+
+    <Button
+        android:id="@+id/acceptCompanion"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/companionList"
+        android:layout_marginTop="100dp"
+        android:text="Companion Requests"
+        android:layout_centerHorizontal="true"/>
+
+
+</RelativeLayout>

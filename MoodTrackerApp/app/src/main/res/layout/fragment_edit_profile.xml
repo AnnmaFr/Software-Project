@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Profile">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerHorizontal="true"
+                    android:text="Profile"
+                    android:textColor="@color/colorPrimaryDark"
+                    android:textSize="32dp"
+                    android:textStyle="bold" />
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/card_image"
+                    android:layout_width="150dp"
+                    android:layout_height="150dp"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginTop="50dp"
+                    app:cardCornerRadius="250dp">
+
+                    <ImageView
+                        android:id="@+id/profile_image"
+                        android:layout_width="150dp"
+                        android:layout_height="150dp"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/ic_android_black_24dp" />
+                </androidx.cardview.widget.CardView>
+
+
+                <ImageButton
+                    android:id="@+id/edit_photo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="50dp"
+                    android:layout_toRightOf="@id/card_image"
+                    android:src="@drawable/ic_baseline_create_24" />
+
+
+                <TextView
+                    android:id="@+id/username"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/card_image"
+                    android:layout_centerHorizontal="true"
+                    android:text="Username:"
+                    android:textStyle="bold"
+                    android:layout_marginTop="22dp"/>
+
+                <EditText
+                    android:id="@+id/edit_username"
+                    android:layout_width="250dp"
+                    android:layout_height="40dp"
+                    android:layout_below="@id/username"
+                    android:layout_centerHorizontal="true"
+                    android:text="user123"
+                    android:inputType="textPersonName"
+                    app:errorTextAppearance="@style/error_appearance"
+                    android:lines="1"/>
+
+                <TextView
+                    android:id="@+id/needPWChangeText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/edit_username"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginTop="22dp"
+                    android:gravity="center"
+                    android:text="To change your Email or password please enter your current password."
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/currentPassword"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/needPWChangeText"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginTop="22dp"
+                    android:text="Current Password"
+                    android:textStyle="bold" />
+
+                <EditText
+                    android:id="@+id/currentPasswordString"
+                    android:layout_width="250dp"
+                    android:layout_height="40dp"
+                    android:layout_below="@id/currentPassword"
+                    android:layout_centerHorizontal="true"
+                    android:inputType="textPassword"
+                    android:text=""
+                    app:errorTextAppearance="@style/error_appearance"
+                    android:maxLines="1"/>
+
+                <TextView
+                    android:id="@+id/email"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/currentPasswordString"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginTop="5dp"
+                    android:text="Email"
+                    android:textStyle="bold" />
+
+                <EditText
+                    android:id="@+id/edit_email"
+                    android:layout_width="250dp"
+                    android:layout_height="40dp"
+                    android:layout_below="@id/email"
+                    android:layout_centerHorizontal="true"
+                    android:text="examplemail@gmail.com"
+                    android:inputType="textEmailAddress"
+                    android:maxLines="1"
+                    />
+
+                <TextView
+                    android:id="@+id/newPW1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/edit_email"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginTop="22dp"
+                    android:text="New Password"
+                    android:textStyle="bold" />
+
+                <EditText
+                    android:id="@+id/newPW1String"
+                    android:layout_width="250dp"
+                    android:layout_height="40dp"
+                    android:layout_below="@id/newPW1"
+                    android:layout_centerHorizontal="true"
+                    android:text=""
+                    android:inputType="textPassword"
+                    app:errorTextAppearance="@style/error_appearance"
+                    android:maxLines="1"/>
+
+                <TextView
+                    android:id="@+id/newPW2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/newPW1String"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginTop="22dp"
+                    android:text="Reenter New Password"
+                    android:textStyle="bold" />
+
+                <EditText
+                    android:id="@+id/newPW2String"
+                    android:layout_width="250dp"
+                    android:layout_height="40dp"
+                    android:layout_below="@id/newPW2"
+                    android:layout_centerHorizontal="true"
+                    android:text=""
+                    android:inputType="textPassword"
+                    app:errorTextAppearance="@style/error_appearance" />
+
+                <Button
+                    android:id="@+id/save"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/newPW2String"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginTop="30dp"
+                    android:text="Save changes" />
+
+                <Button
+                    android:id="@+id/cancel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/save"
+                    android:layout_centerHorizontal="true"
+                    android:text="Go back to Profile" />
+
+            </RelativeLayout>
+        </ScrollView>
+
+
+    </androidx.cardview.widget.CardView>
+
+</RelativeLayout>

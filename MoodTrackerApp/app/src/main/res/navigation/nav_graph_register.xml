@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/nav_graph_register"
+    app:startDestination="@id/registerFragment"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <fragment
+        android:id="@+id/registerFragment"
+        android:name="com.example.moodtrackerapp.RegisterFragment"
+        android:label="RegisterFragment"
+        tools:layout="@layout/fragment_register">
+        <action
+            android:id="@+id/action_registerFragment_to_demographicQuestFragment"
+            app:destination="@id/demographicQuestFragment" />
+        <action
+            android:id="@+id/action_registerFragment_to_consentFormFragment"
+            app:destination="@id/consentFormFragment" />
+        <argument
+            android:name="registerChanges"
+            app:argType="string[]" />
+    </fragment>
+    <fragment
+        android:id="@+id/demographicQuestFragment"
+        android:name="com.example.moodtrackerapp.DemographicQuestFragment"
+        android:label="DemographicQuestFragment"
+        tools:layout="@layout/demographicquest">
+        <action
+            android:id="@+id/action_demographicQuestFragment_to_emoContagionQuest1"
+            app:destination="@id/emoContagionQuest1" />
+        <argument
+            android:name="answers"
+            app:argType="string[]" />
+
+    </fragment>
+    <fragment
+        android:id="@+id/emoContagionQuest1"
+        android:name="com.example.moodtrackerapp.EmoContagionQuest1"
+        android:label="EmoContagionQuest1"
+        tools:layout="@layout/emocontagionquest1">
+        <action
+            android:id="@+id/action_emoContagionQuest1_to_emoContagionQuest2"
+            app:destination="@id/emoContagionQuest2" />
+        <action
+            android:id="@+id/action_emoContagionQuest1_to_demographicQuestFragment"
+            app:destination="@id/demographicQuestFragment" />
+        <argument
+            android:name="answers"
+            app:argType="string[]" />
+
+    </fragment>
+    <fragment
+        android:id="@+id/emoContagionQuest2"
+        android:name="com.example.moodtrackerapp.EmoContagionQuest2"
+        android:label="EmoContagionQuest2"
+        tools:layout="@layout/emocontagionquest2">
+        <action
+            android:id="@+id/action_emoContagionQuest2_to_emoContagionQuest3"
+            app:destination="@id/emoContagionQuest3" />
+        <action
+            android:id="@+id/action_emoContagionQuest2_to_emoContagionQuest1"
+            app:destination="@id/emoContagionQuest1" />
+        <argument
+            android:name="answers"
+            app:argType="string[]" />
+    </fragment>
+    <fragment
+        android:id="@+id/emoContagionQuest3"
+        android:name="com.example.moodtrackerapp.EmoContagionQuest3"
+        android:label="EmoContagionQuest3"
+        tools:layout="@layout/emocontagionquest3">
+        <action
+            android:id="@+id/action_emoContagionQuest3_to_personalityQuest1"
+            app:destination="@id/personalityQuest1" />
+        <action
+            android:id="@+id/action_emoContagionQuest3_to_emoContagionQuest2"
+            app:destination="@id/emoContagionQuest2" />
+        <argument
+            android:name="answers"
+            app:argType="string[]" />
+    </fragment>
+    <fragment
+        android:id="@+id/personalityQuest1"
+        android:name="com.example.moodtrackerapp.PersonalityQuest1"
+        android:label="PersonalityQuest1"
+        tools:layout="@layout/personalityquest1">
+        <action
+            android:id="@+id/action_personalityQuest1_to_personalityQuest2"
+            app:destination="@id/personalityQuest2" />
+        <action
+            android:id="@+id/action_personalityQuest1_to_emoContagionQuest3"
+            app:destination="@id/emoContagionQuest3" />
+        <argument
+            android:name="answers"
+            app:argType="string[]" />
+    </fragment>
+    <fragment
+        android:id="@+id/personalityQuest2"
+        android:name="com.example.moodtrackerapp.PersonalityQuest2"
+        android:label="PersonalityQuest2"
+        tools:layout="@layout/personalityquest2">
+        <action
+            android:id="@+id/action_personalityQuest2_to_personalityQuest3"
+            app:destination="@id/personalityQuest3" />
+        <action
+            android:id="@+id/action_personalityQuest2_to_personalityQuest1"
+            app:destination="@id/personalityQuest1" />
+        <argument
+            android:name="answers"
+            app:argType="string[]" />
+    </fragment>
+    <fragment
+        android:id="@+id/personalityQuest3"
+        android:name="com.example.moodtrackerapp.PersonalityQuest3"
+        android:label="PersonalityQuest3"
+        tools:layout="@layout/personalityquest3">
+        <action
+            android:id="@+id/action_personalityQuest3_to_personalityQuest2"
+            app:destination="@id/personalityQuest2" />
+        <argument
+            android:name="answers"
+            app:argType="string[]" />
+        <action
+            android:id="@+id/action_personalityQuest3_to_registerInstructions"
+            app:destination="@id/registerInstructions" />
+    </fragment>
+    <fragment
+        android:id="@+id/consentFormFragment"
+        android:name="com.example.moodtrackerapp.ConsentFormFragment"
+        android:label="ConsentFormFragment"
+        tools:layout="@layout/consentform">
+        <action
+            android:id="@+id/action_consentFormFragment_to_registerFragment"
+            app:destination="@id/registerFragment" />
+        <argument
+            android:name="registerChanges"
+            app:argType="string[]" />
+    </fragment>
+    <fragment
+        android:id="@+id/registerInstructions"
+        android:name="com.example.moodtrackerapp.RegisterInstructions"
+        android:label="RegisterInstructions" />
+</navigation>

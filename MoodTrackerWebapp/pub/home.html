@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<title>MoodTracker Webinterface</title>
+
+		<!-- local stylesheet, see folder 'css'-->
+		<link href="css/main.css" rel="stylesheet">
+		
+	</head>
+	<body>
+		<div class="topnav">
+			<div id="menuPoints">
+				<button id="HomeButton" class="active" onclick="loadHome()">Home</button>
+				<button id="UserListButton" onclick="loadUserList()">User List</button>
+				<button id="ExperimentSettingsButton" onclick="loadExperimentSettings()">Experiment Settings</button>
+				<button id="DownloadButton" onclick="loadDownloadData()" >Download Data</button>
+				<button id="ChangeAdminPwButton" onclick="loadChangePw()">Change Admin Password</button>
+				<button onclick="logout()">Logout</button>
+			</div>
+		</div>
+		
+		<div id="pageContent">
+		<p>This is the web interface for the mood tracker app software projekt 2020.<br>The contributers are: Alex Frings, Paul Vahlenkamp, Diana Ficano, Anna-Maria Fritschle and Michael Stroh.<br> You can find all the admin functions in the menu displayed at the top of the page.</p>
+		</div>
+		<div style="height:100px;clear: both;"></div>
+		<div id="footer">SoftwareProject Group 3 - 2020</div>
+		
+
+	    <!-- jQuery (necessary for Bootstrap s JavaScript plugins) -->
+	    <script src="https://code.jquery.com/jquery-3.4.1.slim.min.js" integrity="sha384-J6qa4849blE2+poT4WnyKhv5vZF5SrPo0iEjwBvKU7imGFAV0wwj1yYfoRSJoZ+n" crossorigin="anonymous"></script>
+		
+		 <!-- highcharts lib -->
+        <script src="https://code.highcharts.com/highcharts.js"></script>
+        <script src="https://code.highcharts.com/modules/exporting.js"></script>
+        <script src="https://code.highcharts.com/modules/annotations.js"></script>
+		
+		<!-- Initialize Firebase -->
+		<!-- Firebase App (the core Firebase SDK) is always required and must be listed first -->
+	    <script src="/__/firebase/7.17.1/firebase-app.js"></script>
+
+	    <!-- If you enabled Analytics in your project, add the Firebase SDK for Analytics -->
+	    <script src="/__/firebase/7.17.1/firebase-analytics.js"></script>
+
+	    <!-- Add Firebase products that you want to use -->
+	    <script src="/__/firebase/7.17.1/firebase-auth.js"></script>
+	    <script src="/__/firebase/7.17.1/firebase-firestore.js"></script>
+		<script src="/__/firebase/7.17.1/firebase-functions.js"></script>
+		<script src="/__/firebase/7.17.1/firebase-storage.js"></script>
+		<script src="js/main.js"></script>
+	</body>
+</html>

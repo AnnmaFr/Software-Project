@@ -1,0 +1,31 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context="com.example.moodtrackerapp.MainActivity"
+    tools:showIn="navigation_view">
+
+    <item android:title="Menu">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item
+                    android:id="@+id/nav_calendar"
+                    android:title="Calendar" />
+                <item
+                    android:id="@+id/nav_profile"
+                    android:title="Profile" />
+                <item
+                    android:id="@+id/nav_companions"
+                    android:title="Companions" />
+                <item
+                    android:id="@+id/nav_specialSituations"
+                    android:title="Start Questionnaire" />
+                <item
+                    android:id="@+id/nav_help"
+                    android:title="Help" />
+                <item
+                    android:id="@+id/nav_logout"
+                    android:title="Logout" />
+            </group>
+        </menu>
+    </item>
+
+</menu>
